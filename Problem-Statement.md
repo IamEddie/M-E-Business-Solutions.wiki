@@ -1,1 +1,1 @@
-The project is based on a scheduling system for a more efficient and effective transport in the city.
+The project is based on a scheduling system for a more efficient and effective transport system in the city.
