@@ -8,3 +8,6 @@ M-E-Business Solutions is a software development and business analysis company.
 * [Problem Statement](Problem-Statement)
 * [Requirements Gathering and Analysis](Requirements-gathering-and-Analysis)
 * [Planning/Design](Planning-Design)
+* [Prototyping](Prototyping)
+* [Development](Development)
+* [Implementation](Implementation)
