@@ -1,4 +1,4 @@
-##Draw the application &Creating database
+## Draw the application &Creating database
 
 It is the phase that follows just after an analysis of the the problem statement and the environment is done. The process may involve prototyping the technology that has been identified and deemed suitable for the train business for the our client(Shosholoza railways).
 
