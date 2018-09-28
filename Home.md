@@ -1,4 +1,3 @@
-Hello, Welcome to the M-E-Business-Solutions wiki!
-***
+## Hello, Welcome to the M-E-Business-Solutions wiki!
 
 M-E-Business Solutions is a software development and business analysis company.
