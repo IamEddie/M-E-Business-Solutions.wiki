@@ -1,4 +1,4 @@
-# Scheduled meeting with project managers
+## Scheduled meeting with project managers
 Organise an informed meeting and brief with the project managers heading certain departments that will be involved in the project.
 
 ## Research on tools to use
