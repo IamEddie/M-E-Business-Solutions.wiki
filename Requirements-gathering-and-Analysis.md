@@ -1,4 +1,4 @@
-****## Interview and Environmental Assessment
+## Interview and Environmental Assessment
 On this phase, we will first conduct interviews with the client in order to understand the client’s  expectations of the project including who will use the product, how the customer will use the product, and the specific information included with any special customer requirements related to the software.
 We will also do some environmental assessment where we will physically go to the company for some time so that we get some experience of the processes of the company in addition to the interviews.
 
