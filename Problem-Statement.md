@@ -1,4 +1,4 @@
-# About the project
+## About the project
 The project is based on a scheduling system for a more efficient and effective railway system in the city.
 
 ## Problem Statement
