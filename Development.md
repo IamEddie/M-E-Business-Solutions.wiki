@@ -2,6 +2,7 @@ The development phase is the stage at which the real work of building begins. In
 
 **Architecture of the Railway System**
 ![Architecture of the Railway System](https://github.com/IamEddie/M-E-Business-Solutions/blob/master/Resources/Architecture%20of%20the%20Railway%20System.PNG)
+
 * ### Coding the schedule system
 Coding the schedule system - it is the time at which a team of experience developers get down to work coding the application system. The process will include the use of open source software and other world class acquired software suiting the project.
 
