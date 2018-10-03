@@ -1,6 +1,9 @@
 ## Digitalisation of the Shosholoza railways scheduling system.
 The implementation phase is the final stage in our projects. It is a stage that we do soon after the development stage. We will make sure that at this stage the project is ready for implementation. In doing so, we take the following tasks as part of integrating the product to our client system needs.
 
+**Data flow diagram for stage plan adjustment**
+![Data flow diagram for stage plan adjustment](https://github.com/IamEddie/M-E-Business-Solutions/blob/master/Resources/Data%20flow%20diagram%20for%20stage%20plan.PNG)
+
 * Data conversion
 In case of the Shosholoza railways project, data conversion we take all manual scheduled data and capture it in the newly developed application system databases. 
 
