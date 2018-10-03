@@ -1,6 +1,7 @@
 ## About the project
 The project is based on a scheduling system for a more efficient and effective railway system in the city.
 
+### Model Successfully Scheduled Railway System
 ![Model Scheduled Railway System]( https://github.com/IamEddie/M-E-Business-Solutions/blob/master/Resources/China%20train%20system.PNG )
 
 **Problem Statement** \
