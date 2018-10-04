@@ -12,3 +12,9 @@
 |Description| The user can login in the system and utilise the scheduling railway system|
 |Pre-conditions| Manual railway scheduling system|
 |Post-conditions| User can log into the system and do digital schedule|
+|Normal Flow:| 1.0 Create a new schedule 1. User clicks the new schedule button. 2. A pop-up window for a new schedule appears. 3. The user enters a name for the schedule . 4. The user clicks the create button. 5. The pop-up window disappears and a new schedule route becomes visible in the calendar portion of the screen. The schedule displays the current route scheduled. Among the list of schedule is a new tab with the provided schedule name.|
+|Alternative Flows:|1.1	User cancels operation 1. Branch after step 2 of normal flow. 2. User clicks the cancel button. 3. The pop-up window disappears and the screen remains unchanged from when the user clicked the new schedule button 1.2 User adds other users to the schedule 1. Branch after step 3 of normal flow. 2. The user enters the username of other users. 3. Return to step 4 of normal flow|
+|Exceptions:|None|
+|Priority:|High|
+|Use Importance:|Very Important|
+
