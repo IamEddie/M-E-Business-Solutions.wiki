@@ -1,7 +1,7 @@
 ## User Cases
 ### **Use Case 1: Create a Railway Scheduling System** 
 
-|Use Case ID|                                |
+| Use Case ID |                                |
 |:---------|:---------:|
 |Use Case Name:|Create a new project|
 |Created By|Edmore and Masande|
