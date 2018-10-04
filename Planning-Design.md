@@ -6,4 +6,10 @@ On this phase we will conduct some research on the tools we going to use to buil
 The user interface design can also be done at this stage in order to understand how it will look like. We will also look at the scalability of the solution, and the structure of the components that we are building. This is where we look at the many potential solutions and narrow down the choices to determine the most effective and efficient way to construct the solution.
 
 
-. tbl ({l}"Left", {c}"Centered", {r}"Right" \ c(os),  c(machine_type), c(username))
+{| class="wikitable"
+! Header 1
+! Header 2
+! Header 3
+|-
+| cell 1 || cell 2 || cell 3
+|}
