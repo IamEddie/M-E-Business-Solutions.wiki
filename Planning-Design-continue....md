@@ -5,7 +5,7 @@
 |:---------|:---------:|
 |Use Case Name:|Create a new project|
 |Created By|Edmore and Masande|
-|Last Edited By:| |
+|Last Edited By:| Edmore|
 |Date Created: | 27 September 2018|
 |Date Last Updated| 5 October|
 |Actors| User(Shosholaza Railways)|
