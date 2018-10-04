@@ -6,3 +6,5 @@ On this phase we will conduct some research on the tools we going to use to buil
 The user interface design can also be done at this stage in order to understand how it will look like. We will also look at the scalability of the solution, and the structure of the components that we are building. This is where we look at the many potential solutions and narrow down the choices to determine the most effective and efficient way to construct the solution.
 
 tbl (*[,*...] [\ *[,*...] [\ [...]]]) [, markup(str) title(str) width(int) height(int) center left ]
+
+. tbl ("Column 1", "Column 2", "Column 3" \ 10, 100, 1000 )
