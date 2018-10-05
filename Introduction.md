@@ -1,4 +1,4 @@
-## About us & Our Background \
+## About us & Our Background
 
 ![Our Company](https://github.com/IamEddie/M-E-Business-Solutions/blob/master/Resources/M-E-Business%20Solutions.png)
 
