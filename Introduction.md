@@ -1,1 +1,3 @@
 ## Background
+
+The project is about M-E-Business Solutions who are a business analysis and software company. We partnered with Shosholoza Railways company who are a train system, very scared of technology. We took upon our company to digitalise their scheduling system as compared to manual scheduling.  
