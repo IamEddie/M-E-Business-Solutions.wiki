@@ -7,6 +7,7 @@ _By Masande and Edmore_
 
 ## Contents
 
+* [Introduction](https://github.com/IamEddie/M-E-Business-Solutions/wiki/Introduction)
 * [Problem Statement](Problem-Statement)
 * [Requirements Gathering and Analysis](Requirements-gathering-and-Analysis)
 * [Planning/Design](Planning-Design)
