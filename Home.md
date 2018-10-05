@@ -2,6 +2,8 @@
 
 M-E-Business Solutions is a software development and business analysis company.
 
+_By Masande and Edmore_
+
 
 ## Contents
 
