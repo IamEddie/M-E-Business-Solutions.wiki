@@ -1,7 +1,7 @@
 ## User Cases
 ### **Use Case 1: Create a Railway Scheduling System** 
 
-| Use Case ID |           3079295 or 3879510                     |
+| Use Case ID |                                |
 |:---------|:---------:|
 |Use Case Name:|Create a new project|
 |Created By|Edmore and Masande|
