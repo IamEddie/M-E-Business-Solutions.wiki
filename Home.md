@@ -2,7 +2,7 @@
 
 M-E-Business Solutions is a software development and business analysis company.
 
-_By Masande and Edmore_
+_By Masande Notununu(3879510) and Edmore Mlotshwa(3079295)_
 
 
 ## Contents
